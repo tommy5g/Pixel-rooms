@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/vance/AppData/Roaming/Godot/app_userdata/**)",
+      "Read(//c/Users/vance/AppData/Roaming/Godot/**)",
+      "Bash(python3 -c 'import struct,sys; d=open\\('\\\\''__TRACKED_VAR__'\\\\'','\\\\''rb'\\\\''\\).read\\(\\); w,h=struct.unpack\\('\\\\''>II'\\\\'',d[16:24]\\); print\\(f'\\\\''{w} x {h} px  ->  {w//32} cols x {h//32} rows at 32px tiles'\\\\''\\)')",
+      "Bash(powershell.exe -NoProfile -Command 'Add-Type -AssemblyName System.Drawing; $i=[System.Drawing.Image]::FromFile\\('\\\\''C:\\\\Users\\\\vance\\\\Documents\\\\new-game-project\\\\assets\\\\tileset_level0.png'\\\\''\\); Write-Output \"$\\($i.Width\\) x $\\($i.Height\\) px -> $\\([math]::Floor\\($i.Width/32\\)\\) cols x $\\([math]::Floor\\($i.Height/32\\)\\) rows at 32px\"; $i.Dispose\\(\\)')"
+    ]
+  }
+}
